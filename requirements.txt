@@ -1,0 +1,7 @@
+# Loan Default Prediction - Streamlit app dependencies
+# NumPy 2.x is required for pickle files that reference numpy._core.
+numpy>=2.0,<2.3
+pandas>=2.2,<3.0
+scikit-learn==1.6.1
+joblib>=1.4,<2.0
+streamlit>=1.41,<2.0
